@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/hp/Downloads/AV_GAME/g/game_rebuild/build/cmake_install.cmake",
+		"C:/Users/hp/Downloads/AV_GAME/g/game_rebuild/build/raylib/cmake_install.cmake",
+		"C:/Users/hp/Downloads/AV_GAME/g/game_rebuild/build/raylib/raylib/cmake_install.cmake",
+		"C:/Users/hp/Downloads/AV_GAME/g/game_rebuild/build/raylib/raylib/external/glfw/cmake_install.cmake",
+		"C:/Users/hp/Downloads/AV_GAME/g/game_rebuild/build/raylib/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
